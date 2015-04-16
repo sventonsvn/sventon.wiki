@@ -6,7 +6,7 @@ _These instructions are for sventon 2.5.x_
   1. [Java SE 6](http://www.oracle.com/technetwork/java/javase/downloads/) or later.
   1. A servlet container supporting Servlet 2.4 and JSP 2.0, such as [Tomcat 6.0](http://tomcat.apache.org/) or later.
   1. A [Subversion](http://subversion.apache.org/) repository.
-  1. sventon [installation file](http://www.sventon.org/).
+  1. sventon installation file, which you probably have to be [building](Building) yourself..
 
 **Prequisites JavaHL**
 In addition to the items above:
