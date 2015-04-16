@@ -1,6 +1,6 @@
 _These instructions are for sventon 2.5.x_
 
-The sventon team provides binaries for current sventon releases and betas. Occasionally developer previews are also available for download. Downloads can be found at http://www.sventon.org.
+The sventon team provides binaries for current sventon releases and betas. Occasionally developer previews are also available for download. Downloads are no longer provided.
 
 Starting with release 1.4 sventon is using Maven for building.
 
@@ -8,11 +8,11 @@ To build sventon from trunk, follow these steps (if you are running OS X 10.5, M
 
 1. Download and install [Maven 2](http://maven.apache.org/)
 
-2. Download and install [Subversion](http://subversion.tigris.org)
+2. Download and install [Subversion](http://subversion.apache.org)
 
 3. Export the code from the sventon Subversion repository:
 ```
-svn export svn://svn.berlios.de/sventon/trunk sventon-build
+git clone git@github.com:sventonsvn/sventon.git sventon-build
 ```
 This will create a `sventon-build` subdirectory containing all the source and libraries.
 
