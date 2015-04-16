@@ -62,7 +62,7 @@ Yes. It is hard to test all possible combinations, so please report issues if yo
 For Tomcat to work correctly with non-US-ASCII charsets, the Tomcat connector attribute `URIEncoding` should be set to UTF-8, or alternatively the attribute `useBodyEncodingForURI` should be set to true.
 
 ### Can I send suggestions for new functions? ###
-Yes, please do! But we cannot guarantee when or if your suggestion will be implemented.
+No, please don't. Development of sventon has stopped. But please make a fork here at GitHub and add it youself!
 
 ### Will sventon be avaliable for CVS (or any other version control system) in the future? ###
 No, there are currently no such plans.
@@ -77,10 +77,7 @@ Starting with version 2.5.x sventon is supplied in two versions, one using SVNKi
 Well, we kind of needed the functionality but we couldn't find what we were looking for, so we went ahead and started this project.
 
 ### Is there a publicly running version of Sventon that I can try? ###
-Yes! You can browse the sventon Subversion repository using [sventon](http://svn.sventon.org/).
-Please note that the repository and the sventon instance is hosted in two geographically different locations. This could make the sventon instance response times sluggish from time to time.
-
-Also, have a look at the [screenshots](http://www.sventon.org/index.php?page=screenshots) to get an idea of what a running sventon installation could look like.
+Nope. Not any more.
 
 ### Can I change the layout of the RSS feed? ###
 Yes. It's template based, and the default template file is called `rsstemplate.html` and is located in `WEB-INF/classes`. Edit it the way you want it. See [RSSTemplate](RSSTemplate) for substitution properties.
@@ -89,7 +86,7 @@ Yes. It's template based, and the default template file is called `rsstemplate.h
 Probably. See [Integrating](Integrating) for a list of known tools with sventon support.
 
 ### Where can I find the change history? ###
-[Here](http://svn.sventon.org/repos/berlios/show/trunk/changes.txt?revision=HEAD&format=raw)!
+[Here](https://github.com/sventonsvn/sventon/blob/master/changes.txt)!
 
 ### How do I enable the administrator functionality? ###
 Edit the file `WEB-INF/applicationContext.xml` and change the property `editableConfig` to `true` and set a login password by changing the property `configPassword` to something other than the default `password`.
