@@ -33,7 +33,7 @@ Sample configuration
 ## Continuous integration ##
 
 ### Hudson ###
-Website: https://hudson.dev.java.net/
+Website: http://hudson-ci.org/
 Support for sventon is included starting with build 1.157
 
 ### Luntbuild ###
