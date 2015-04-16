@@ -44,7 +44,7 @@ No. Unless something really scary is going on, sventon will only perform read op
 No.
 
 ### Why is not file type XYZ colorized when displayed in sventon? ###
-sventon uses the [JHighlight](https://jhighlight.dev.java.net/) library to colorize files, which supports a fairly big, but limited, number of file formats.
+sventon uses the JHighlight library to colorize files, which supports a fairly big, but limited, number of file formats.
 The file extension mapping is done in `WEB-INF/applicationContext.xml` to enable easy modification or additions.
 
 ### Why is the binary file type XYZ treated as a text file when I view it in sventon? ###
