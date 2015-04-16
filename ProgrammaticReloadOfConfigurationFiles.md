@@ -11,7 +11,7 @@ The functionality is limited to ''adding'' and ''removing'' repositories. Renami
 See [sventon.properties](SventonProperties) and [Sventon Configuration Directory Layout](SventonConfigurationDirectoryLayout) for further information.
 
 ### Removing a repository ###
-# Rename the `sventon.properties` file of the repository you would like to delete to `sventon.properties_bak`.
+1. Rename the `sventon.properties` file of the repository you would like to delete to `sventon.properties_bak`.
 
 By renaming the properties file it is marked for deletion. When reloading the configuration repositories marked for deletion will be deleted by sventon.
 
