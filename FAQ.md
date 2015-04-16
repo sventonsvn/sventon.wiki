@@ -4,7 +4,7 @@
 sventon is a pure java web application for browsing [Subversion](http://subversion.apache.org) version control system repositories.
 
 ### What features does sventon have? ###
-Read the [feature list](http://www.sventon.org/index.php?page=features)
+Many (the feature list is no longer around).
 
 ### What do I need to run sventon? ###
 [Java SE 6](http://www.oracle.com/technetwork/java/javase/downloads/) or higher and a servlet container like [Tomcat 6.0](http://tomcat.apache.org/). The Java SE 6 is a requirement since sventon 2.5.0. sventon 2.1.x requires Java 1.5 or higher.
