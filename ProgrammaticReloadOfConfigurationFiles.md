@@ -5,8 +5,8 @@ The functionality is limited to ''adding'' and ''removing'' repositories. Renami
 ## Adding and removing directories by updating the configuration files ##
 
 ### Adding a repository ###
-# Create a new directory below the `sventon_config/<context root>/` directory. The name of this directory will be the name of the configured repository in sventon. Whitespace is not supported in the directory name.
-# Add a sventon properties file to the newly created directory. The name of the file must be `sventon.properties`.
+1. Create a new directory below the `sventon_config/<context root>/` directory. The name of this directory will be the name of the configured repository in sventon. Whitespace is not supported in the directory name.
+2. Add a sventon properties file to the newly created directory. The name of the file must be `sventon.properties`.
 
 See [sventon.properties](SventonProperties) and [Sventon Configuration Directory Layout](SventonConfigurationDirectoryLayout) for further information.
 
